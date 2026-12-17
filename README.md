@@ -1,4 +1,4 @@
-# PreEntrega 2. Tablas Principales con Restricciones y Datos Iniciales
+# Proyecto Capstone.
 Comision: SQL
 
 Creador: Pirela, Moises.
@@ -7,6 +7,9 @@ Creador: Pirela, Moises.
 ## Versión
 1.0
 
-# DESCRIPCION DEL PROYECTO
-El proyecto consiste en la creación de una base de datos llamada retail_project, con tablas de clientes, productos y ventas, considerando ciertas restricciones relacionadas con claves primarias,
+# DESCRIPCIÓN DEL PROYECTO
+El proyecto consiste en la creación de una base de datos llamada capstone_project, con tablas de clientes, productos, ventas y categorías considerando ciertas restricciones relacionadas con claves primarias,
 foráneas, tipo de dato, etc. 
+
+
+
