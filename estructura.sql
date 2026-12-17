@@ -2,7 +2,7 @@
 CREATE DATABASE capstone_project;
 
 -- Conectarse a la nueva base de datos
-\c retail_project_db;
+\c capstone_project;
 
 -- DDL para creación de tablas
 -- Tabla clientes
